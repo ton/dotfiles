@@ -35,6 +35,9 @@ exec --no-startup-id wl-paste -w 'wl-copy -p'
 # Ensure dunst can be started trough systemd.
 exec --no-startup-id systemctl --user import-environment WAYLAND_DISPLAY
 
+# Auto-suspend system after 15 minutes.
+exec --no-startup-id swayidle -w timeout 900 'systemctl suspend'
+
 ##
 # Cosmetic settings
 ##
