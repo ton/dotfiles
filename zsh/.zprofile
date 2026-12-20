@@ -15,7 +15,7 @@ then
         # Generate a host specific Waybar configuration.
         $HOME/.config/waybar/host_specific_config.sh > $HOME/.config/waybar/config
 
-        exec sway --unsupported-gpu
+        exec sway --unsupported-gpu > $HOME/.local/share/sway/sway.log
     else
         exec startx | tee $HOME/.local/share/xorg/startx.log
     fi
