@@ -56,7 +56,7 @@ client.focused_inactive $lgreen $dgreen $black $dgreen
 client.unfocused $dgreen $black $dgreen $black
 
 # Automatically move windows with the build_output role to the scratchpad.
-for_window [class = "build_output"] move scratchpad, scratchpad show
+for_window [app_id = "build_output"] move scratchpad, scratchpad show
 
 # Floating applications.
 for_window [app_id = "Floating"] floating enable
@@ -136,6 +136,10 @@ mode "resize" {
     bindsym Escape mode "default"
     bindsym q mode "default"
 }
+
+# Scratchpad shortcuts.
+bindsym $mod+s scratchpad show
+bindsym $mod+Shift+s move scratchpad
 
 # Session shortcuts.
 bindsym $mod+Shift+c exec --no-startup-id $HOME/.config/sway/host_specific_config.sh > $HOME/.config/sway/config; reload
