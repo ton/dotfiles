@@ -73,7 +73,8 @@ vim.g.maplocalleader = ';'
 -- this configuration.
 ---------------------------------------------------------------------------------
 
-vim.keymap.set('!', '<C-h>', '<C-w>', { noremap = true }) -- delete previous word (enables C-BS as well)
+vim.keymap.set('!', '<C-h>', '<C-w>', { noremap = true }) -- delete previous word
+vim.keymap.set('!', '<C-BS>', '<C-w>', { noremap = true })-- delete previous word
 
 vim.keymap.set('', 'Y', 'y$', {})                         -- map Y to copy to the end of the line (which is more logical, also according to the Vim manual)
 vim.keymap.set('', '<C-s>', '<ESC>:w<CR>a', {})           -- save the current file
