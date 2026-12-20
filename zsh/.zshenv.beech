@@ -2,3 +2,5 @@ host_color=130
 
 export PKG_CONFIG_PATH=${PKG_CONFIG_PATH}:/usr/local/lib/pkgconfig
 export MANPATH=${MANPATH}:/usr/local/man
+
+export TERMINAL=foot

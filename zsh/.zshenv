@@ -57,7 +57,6 @@ export TERMINFO="$HOME_LOCAL/share/terminfo"
 
 # Use st as the default terminal, ensure COLORTERM is set to 24bit to enable
 # true color support in notcurses for example.
-export TERMINAL=st
 export COLORTERM=24bit
 
 # Disable virtualenv prompt by default (we handle it ourselves).

@@ -1,3 +1,5 @@
 host_color=154
 
 export TCLLIBPATH="/usr/lib/tclx8.4"
+
+export TERMINAL=st
