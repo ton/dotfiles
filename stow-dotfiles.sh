@@ -17,6 +17,7 @@ stow \
     mplayer \
     ncmpcpp \
     nvim \
+    opencode \
     pass-git-helper \
     polybar \
     scripts \
