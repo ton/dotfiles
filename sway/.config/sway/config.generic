@@ -71,8 +71,8 @@ for_window [all] inhibit_idle fullscreen
 # Use the Windows key as modifier key.
 set $mod Mod4
 
-# Execute a terminal emulator.
-bindsym $mod+Return exec foot
+# Execute a terminal emulator with smart splitting.
+bindsym $mod+Return exec --no-startup-id i3-smart-split.py foot
 
 # Kill focused window.
 bindsym $mod+q kill
