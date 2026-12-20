@@ -1,6 +1,6 @@
 * {
     /* `otf-font-awesome` is required to be installed for icons */
-    font-family: FontAwesome, Noto;
+    font-family: "Symbols Nerd Font Mono", Noto;
 }
 
 window#waybar {
