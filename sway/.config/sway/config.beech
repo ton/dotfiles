@@ -4,5 +4,5 @@ output "*" {
 }
 
 input "*" {
-    xkb_options "ctrl:nocaps"
+    xkb_options ctrl:nocaps,compose:ralt
 }
