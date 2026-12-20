@@ -143,7 +143,6 @@ bindsym $mod+Shift+s move scratchpad
 
 # Session shortcuts.
 bindsym $mod+Shift+c exec --no-startup-id $HOME/.config/sway/host_specific_config.sh > $HOME/.config/sway/config; reload
-bindsym $mod+Shift+r exec --no-startup-id $HOME/.config/sway/host_specific_config.sh > $HOME/.config/sway/config; restart
 bindsym $mod+Shift+Escape exit
 
 # Media related key bindings.
