@@ -60,7 +60,7 @@ vim.o.autoread = true                       -- automatically reload a file when 
 vim.o.backup = true                         -- enable backups
 vim.o.backupdir = vim.fn.stdpath('state') .. '/backup'
 vim.o.undofile = true                       -- enable persistent undo
-vim.o.clipboard = 'unnamedplus'             -- use the system clipboard by default
+vim.o.clipboard = 'unnamed,unnamedplus'     -- use the system clipboard by default
 vim.o.history = 50                          -- keep 50 lines of command line history
 
 vim.g.mapleader = '\\'
