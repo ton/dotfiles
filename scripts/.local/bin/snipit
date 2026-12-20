@@ -1,2 +1,22 @@
 #!/bin/sh
-scrot -s -e 'xclip -selection clipboard -t image/png -i $f' $HOME/tmp/screenshot.png
+# Determine the window manager context; prefer Sway in case it is installed,
+# otherwise fall back to i3.
+wm=
+if [ -n "${SWAYSOCK:-}" ]; then
+    wm=sway
+elif [ -n "${I3SOCK:-}" ]; then
+    wm=i3
+fi
+
+case "$wm" in
+    sway)
+        exec grim -g "$(slurp -d)" -t png - | wl-copy -t image/png
+        ;;
+    i3)
+        exec scrot -s -e 'xclip -selection clipboard -t image/png -i $f' $HOME/tmp/screenshot.png
+        ;;
+    *)
+        echo "Cannot determine the active window manager" >&2
+        exit 1
+        ;;
+esac
