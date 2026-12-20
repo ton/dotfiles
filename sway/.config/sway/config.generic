@@ -34,8 +34,8 @@ exec --no-startup-id sway-sync-clipboards.sh
 # Ensure dunst can be started trough systemd.
 exec --no-startup-id systemctl --user import-environment WAYLAND_DISPLAY
 
-# Auto-suspend system after 15 minutes.
-exec --no-startup-id swayidle -w timeout 900 'systemctl suspend'
+# Suspend the system after 15 minutes in case no audio is being played.
+exec --no-startup-id swayidle -w timeout 900 'pactl list sink-inputs | grep -q "Corked: no" || systemctl suspend'
 
 ##
 # Cosmetic settings
@@ -60,6 +60,9 @@ for_window [class = "build_output"] move scratchpad, scratchpad show
 
 # Floating applications.
 for_window [app_id = "Floating"] floating enable
+
+# Inhibit suspend in case a fullscreen window is shown.
+for_window [all] inhibit_idle fullscreen
 
 ##
 # Keyboard bindings
